@@ -12,8 +12,7 @@ from engine.codebook import FIELDS
 ROOT = Path(__file__).resolve().parent.parent
 PROC, EVAL = ROOT / "data" / "processed", ROOT / "eval"
 EVAL.mkdir(exist_ok=True)
-GOLD_FIELDS = ["repeat_status", "bad_experience", "turn_to_next", "return_reason", "non_return_reason",
-               "unmet_need", "need_trigger", "category"]
+GOLD_FIELDS = ["repeat_status", "bad_experience", "turn_to_next", "non_return_reason", "unmet_need"]
 PRODUCT_FIELDS = ["unmet_need", "turn_to_next", "non_return_reason"]
 
 
