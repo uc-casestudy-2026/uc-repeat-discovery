@@ -67,10 +67,10 @@ with tabs[0]:
         fig = px.bar(opp.sort_values("score"), x="score", y="Need", orientation="h", text="score",
                      color_discrete_sequence=[BLUE], hover_data=["posts", "at_risk_pct", "no_bad_exp_pct", "controllability"])
         fig.update_layout(height=420, margin=dict(l=0, r=10, t=10, b=0), xaxis_title="Score (top = 100)", yaxis_title="")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
         st.dataframe(opp[["Need", "score", "posts", "at_risk_pct", "no_bad_exp_pct", "controllability"]]
                      .rename(columns={"at_risk_pct": "% at risk", "no_bad_exp_pct": "% nothing went wrong"}),
-                     hide_index=True, use_container_width=True)
+                     hide_index=True, width="stretch")
     st.info("Counts under 15 show a pattern, not its size.")
 
 # ---------------- 2. Research questions ----------------
@@ -96,7 +96,7 @@ with tabs[1]:
                                  title=CODEBOOK[f]["question"])
                     fig.update_layout(height=60 + 28 * len(d), margin=dict(l=0, r=0, t=40, b=0), yaxis_title="",
                                       yaxis={"categoryorder": "total ascending"}, title_font_size=14)
-                    col.plotly_chart(fig, use_container_width=True)
+                    col.plotly_chart(fig, width="stretch")
 
 # ---------------- 3. Returners vs at-risk ----------------
 with tabs[2]:
@@ -115,7 +115,7 @@ with tabs[2]:
                      pattern_shape_map={"Returners": "", "At risk": "/"})
         fig.update_layout(height=80 + 40 * len(d), xaxis_title="% of the group's posts", yaxis_title="",
                           margin=dict(l=0, r=0, t=10, b=0))
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
 # ---------------- 4. Segments ----------------
 with tabs[3]:
@@ -128,7 +128,7 @@ with tabs[3]:
         tab.index = tab.index.map(nice)
         tab.columns = tab.columns.map(nice)
         tab.insert(0, "Posts", tab.sum(axis=1))
-        st.dataframe(tab, use_container_width=True)
+        st.dataframe(tab, width="stretch")
         st.caption("Most posts do not state city, household or acquisition. Small rows show a pattern, not its size.")
 
 # ---------------- 5. Ask the engine ----------------
@@ -191,7 +191,7 @@ with tabs[5]:
     st.caption(f"{len(v)} posts")
     st.dataframe(v[["stratum", "source", "date", "rating", "quote", "repeat_status", "turn_to_next", "non_return_reason",
                     "return_reason", "unmet_need", "category", "bad_experience", "url"]],
-                 hide_index=True, use_container_width=True,
+                 hide_index=True, width="stretch",
                  column_config={"url": st.column_config.LinkColumn("Link")})
 
 # ---------------- 7. Bias check ----------------
@@ -214,7 +214,7 @@ with tabs[6]:
         fig = px.bar(d, x="Stars", y="Share %", color="Group", barmode="group",
                      color_discrete_map={"All Play Store ratings": BLUE, "Our sample of written reviews": ORANGE})
         fig.update_layout(height=320, margin=dict(l=0, r=0, t=10, b=0))
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
     st.markdown("What we do: (a) every store review is reweighted so the star mix matches all ratings "
                 f"(weights by star: {w}); (b) every theme is also counted only among posts where nothing went wrong; "
                 "(c) the opportunity score rewards needs raised by people who had no bad experience.")
@@ -247,7 +247,7 @@ with tabs[7]:
         st.dataframe(pd.DataFrame({"Field": [nice(k) for k in golden["per_field"]], "Agreement %": list(golden["per_field"].values())}),
                      hide_index=True)
         with st.expander("Where the AI disagreed with the human label"):
-            st.dataframe(pd.DataFrame(golden["misses"]), hide_index=True, use_container_width=True)
+            st.dataframe(pd.DataFrame(golden["misses"]), hide_index=True, width="stretch")
 
 # ---------------- 9. How it works ----------------
 with tabs[8]:

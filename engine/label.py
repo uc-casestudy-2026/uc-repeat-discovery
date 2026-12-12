@@ -102,6 +102,8 @@ def main(limit=None, batch=8):
                 lab = label_one(client, r, retry[r["id"]])
             except Exception as e:
                 lab = None; retry[r["id"]] = retry[r["id"]] + [f"api error {str(e)[:80]}"]
+            if lab is None and any("api error" in e for e in retry[r["id"]]):
+                continue  # quota/API problem, not a quality failure: leave it for the next run
             errs = [] if (lab and lab.get("relevant") is False) else (run_gates(lab, r["text"]) if lab else retry[r["id"]])
             st = _record(r, lab, errs, 2, out_p, fail_p); stats[st] = stats.get(st, 0) + 1
         print(i + len(recs), stats, flush=True)
