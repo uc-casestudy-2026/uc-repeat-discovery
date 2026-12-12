@@ -1,0 +1,21 @@
+{
+  "raw": {
+    "alt_apps_play": 8211,
+    "app_store": 961,
+    "play_store": 5113
+  },
+  "kept": {
+    "alt_apps_play": 771,
+    "app_store": 778,
+    "play_store": 3930
+  },
+  "sample": {
+    "alt_apps_play": 230,
+    "app_store": 200,
+    "play_store": 360
+  },
+  "sample_by_stratum": {
+    "random": 520,
+    "targeted": 270
+  }
+}

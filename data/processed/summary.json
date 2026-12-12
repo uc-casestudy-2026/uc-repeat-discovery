@@ -1,0 +1,1196 @@
+{
+  "n_core": 357,
+  "n_random": 244,
+  "by_stratum": {
+    "random": 244,
+    "targeted": 113
+  },
+  "by_source": {
+    "alt_apps_play": 185,
+    "app_store": 151,
+    "play_store": 21
+  },
+  "star_weights": {
+    "1": 0.049,
+    "2": 0.086,
+    "3": 0.194,
+    "4": 2.005,
+    "5": 3.16
+  },
+  "bad_experience_pct": 70.5,
+  "store_bad_pct": 85.0,
+  "alt_bad_pct": 53.2,
+  "research_questions": {
+    "1": {
+      "expectation_after": {
+        "all": {
+          "nothing_more": 38,
+          "warranty_or_fix_if_issue": 26,
+          "clear_final_price": 22,
+          "quick_support_response": 13,
+          "same_professional_next_time": 7,
+          "reminder_when_due": 2
+        },
+        "weighted": {
+          "nothing_more": 47.06999999999999,
+          "clear_final_price": 31.010999999999996,
+          "warranty_or_fix_if_issue": 22.807999999999993,
+          "quick_support_response": 10.491,
+          "same_professional_next_time": 9.16,
+          "reminder_when_due": 0.098
+        },
+        "random": {
+          "clear_final_price": 21,
+          "warranty_or_fix_if_issue": 16,
+          "nothing_more": 16,
+          "quick_support_response": 12,
+          "same_professional_next_time": 4
+        },
+        "random_weighted": {
+          "clear_final_price": 27.850999999999996,
+          "nothing_more": 19.487,
+          "warranty_or_fix_if_issue": 14.962999999999997,
+          "quick_support_response": 10.442,
+          "same_professional_next_time": 6.16
+        },
+        "no_bad_experience": {
+          "nothing_more": 12,
+          "clear_final_price": 11,
+          "same_professional_next_time": 7,
+          "reminder_when_due": 1
+        }
+      }
+    },
+    "2": {
+      "need_trigger": {
+        "all": {
+          "routine_due": 50,
+          "breakdown_urgent": 38,
+          "self_care_routine": 24,
+          "event_or_occasion": 10,
+          "moving_in_or_out": 3
+        },
+        "weighted": {
+          "routine_due": 67.936,
+          "self_care_routine": 29.840999999999998,
+          "breakdown_urgent": 22.26299999999999,
+          "event_or_occasion": 10.054,
+          "moving_in_or_out": 3.258
+        },
+        "random": {
+          "breakdown_urgent": 34,
+          "routine_due": 29,
+          "self_care_routine": 22,
+          "event_or_occasion": 8,
+          "moving_in_or_out": 3
+        },
+        "random_weighted": {
+          "routine_due": 43.56199999999998,
+          "self_care_routine": 27.840999999999998,
+          "breakdown_urgent": 22.066999999999993,
+          "event_or_occasion": 9.811,
+          "moving_in_or_out": 3.258
+        },
+        "no_bad_experience": {
+          "routine_due": 16,
+          "self_care_routine": 11,
+          "moving_in_or_out": 1
+        }
+      }
+    },
+    "3": {
+      "turn_to_next": {
+        "all": {
+          "other_app_or_platform": 145,
+          "urban_company_again": 23,
+          "same_pro_directly": 11,
+          "known_local_provider": 4,
+          "do_it_themselves": 1
+        },
+        "weighted": {
+          "other_app_or_platform": 130.18700000000013,
+          "urban_company_again": 60.928999999999974,
+          "same_pro_directly": 11.0,
+          "known_local_provider": 5.2090000000000005,
+          "do_it_themselves": 3.16
+        },
+        "random": {
+          "other_app_or_platform": 92,
+          "urban_company_again": 20,
+          "same_pro_directly": 5,
+          "known_local_provider": 3,
+          "do_it_themselves": 1
+        },
+        "random_weighted": {
+          "other_app_or_platform": 75.97800000000011,
+          "urban_company_again": 53.60899999999998,
+          "known_local_provider": 5.16,
+          "same_pro_directly": 5.0,
+          "do_it_themselves": 3.16
+        },
+        "no_bad_experience": {
+          "other_app_or_platform": 47,
+          "urban_company_again": 21,
+          "same_pro_directly": 11
+        }
+      }
+    },
+    "4": {
+      "return_reason": {
+        "all": {
+          "consistent_quality": 39,
+          "fixed_transparent_price": 3,
+          "convenient_slots_rescheduling": 1
+        },
+        "weighted": {
+          "consistent_quality": 69.23999999999998,
+          "fixed_transparent_price": 4.354,
+          "convenient_slots_rescheduling": 1.0
+        },
+        "random": {
+          "consistent_quality": 27,
+          "fixed_transparent_price": 1
+        },
+        "random_weighted": {
+          "consistent_quality": 55.079999999999984,
+          "fixed_transparent_price": 0.194
+        },
+        "no_bad_experience": {
+          "consistent_quality": 38,
+          "fixed_transparent_price": 2,
+          "convenient_slots_rescheduling": 1
+        }
+      },
+      "non_return_reason": {
+        "all": {
+          "poor_or_inconsistent_quality": 125,
+          "support_or_refund_trouble": 37,
+          "no_show_late_or_cancelled": 31,
+          "extra_charges_or_upsell": 28,
+          "costlier_than_local": 10,
+          "prefers_known_local_person": 1
+        },
+        "weighted": {
+          "poor_or_inconsistent_quality": 96.12600000000016,
+          "no_show_late_or_cancelled": 35.400999999999996,
+          "support_or_refund_trouble": 33.178999999999995,
+          "extra_charges_or_upsell": 22.697,
+          "costlier_than_local": 6.378,
+          "prefers_known_local_person": 0.049
+        },
+        "random": {
+          "poor_or_inconsistent_quality": 112,
+          "support_or_refund_trouble": 18,
+          "no_show_late_or_cancelled": 13,
+          "extra_charges_or_upsell": 8,
+          "costlier_than_local": 4,
+          "prefers_known_local_person": 1
+        },
+        "random_weighted": {
+          "poor_or_inconsistent_quality": 81.91700000000016,
+          "no_show_late_or_cancelled": 17.836,
+          "support_or_refund_trouble": 14.635999999999997,
+          "extra_charges_or_upsell": 4.341000000000001,
+          "costlier_than_local": 1.329,
+          "prefers_known_local_person": 0.049
+        },
+        "no_bad_experience": {
+          "costlier_than_local": 3,
+          "extra_charges_or_upsell": 1
+        }
+      }
+    },
+    "5": {
+      "outside_app": {
+        "all": {
+          "use_other_app": 12,
+          "compare_price_with_local": 3,
+          "use_society_or_whatsapp_group": 1
+        },
+        "weighted": {
+          "use_other_app": 5.7459999999999996,
+          "compare_price_with_local": 1.0979999999999999,
+          "use_society_or_whatsapp_group": 0.049
+        },
+        "random": {
+          "use_other_app": 9,
+          "compare_price_with_local": 3,
+          "use_society_or_whatsapp_group": 1
+        },
+        "random_weighted": {
+          "use_other_app": 1.5369999999999995,
+          "compare_price_with_local": 1.0979999999999999,
+          "use_society_or_whatsapp_group": 0.049
+        },
+        "no_bad_experience": {
+          "use_other_app": 1
+        }
+      }
+    },
+    "8": {
+      "unmet_need": {
+        "all": {
+          "reliable_on_time_arrival": 47,
+          "warranty_claim_clarity": 24,
+          "know_fair_price_before_booking": 22,
+          "faster_support_resolution": 4,
+          "know_scope_and_extra_work_cost": 4,
+          "know_when_next_service_due": 4,
+          "single_place_for_home_upkeep": 2
+        },
+        "weighted": {
+          "reliable_on_time_arrival": 47.22099999999999,
+          "warranty_claim_clarity": 21.023999999999994,
+          "know_fair_price_before_booking": 12.893000000000004,
+          "know_when_next_service_due": 6.16,
+          "faster_support_resolution": 6.064,
+          "know_scope_and_extra_work_cost": 5.354,
+          "single_place_for_home_upkeep": 3.246
+        },
+        "random": {
+          "reliable_on_time_arrival": 36,
+          "know_fair_price_before_booking": 15,
+          "warranty_claim_clarity": 10,
+          "faster_support_resolution": 4,
+          "single_place_for_home_upkeep": 2,
+          "know_scope_and_extra_work_cost": 1
+        },
+        "random_weighted": {
+          "reliable_on_time_arrival": 32.85199999999999,
+          "warranty_claim_clarity": 13.680999999999997,
+          "faster_support_resolution": 6.064,
+          "know_fair_price_before_booking": 4.684000000000004,
+          "single_place_for_home_upkeep": 3.246,
+          "know_scope_and_extra_work_cost": 3.16
+        },
+        "no_bad_experience": {
+          "know_fair_price_before_booking": 3,
+          "single_place_for_home_upkeep": 1
+        }
+      }
+    },
+    "6": {
+      "repeat_status": {
+        "all": {
+          "will_not_return": 195,
+          "will_return": 44,
+          "repeat_user": 20,
+          "undecided": 13
+        },
+        "weighted": {
+          "will_not_return": 155.12200000000027,
+          "will_return": 52.64,
+          "repeat_user": 46.92499999999998,
+          "undecided": 12.181999999999999
+        },
+        "random": {
+          "will_not_return": 141,
+          "will_return": 29,
+          "repeat_user": 17,
+          "undecided": 4
+        },
+        "random_weighted": {
+          "will_not_return": 105.21600000000025,
+          "repeat_user": 39.60499999999999,
+          "will_return": 37.64,
+          "undecided": 0.415
+        },
+        "no_bad_experience": {
+          "will_return": 43,
+          "repeat_user": 18,
+          "will_not_return": 4,
+          "undecided": 1
+        }
+      },
+      "bad_experience": {
+        "all": {
+          "yes": 260,
+          "no": 96
+        },
+        "weighted": {
+          "yes": 220.3160000000004,
+          "no": 135.72299999999996
+        },
+        "random": {
+          "yes": 172,
+          "no": 72
+        },
+        "random_weighted": {
+          "yes": 135.17400000000032,
+          "no": 106.19399999999995
+        },
+        "no_bad_experience": {
+          "no": 96
+        }
+      }
+    },
+    "7": {
+      "category": {
+        "all": {
+          "salon_women": 59,
+          "cleaning": 54,
+          "multiple": 42,
+          "ac_appliance_repair": 30,
+          "instahelp_quick_maid": 16,
+          "salon_men_massage": 13,
+          "plumbing": 7,
+          "electrical": 7,
+          "carpentry": 3,
+          "water_purifier": 3,
+          "painting": 2,
+          "pest_control": 2
+        },
+        "weighted": {
+          "salon_women": 58.641,
+          "multiple": 55.93300000000001,
+          "cleaning": 55.78899999999999,
+          "ac_appliance_repair": 23.116999999999997,
+          "salon_men_massage": 19.534,
+          "plumbing": 10.627,
+          "instahelp_quick_maid": 8.139000000000001,
+          "electrical": 6.565000000000001,
+          "pest_control": 3.354,
+          "painting": 3.209,
+          "water_purifier": 0.29200000000000004,
+          "carpentry": 0.14700000000000002
+        },
+        "random": {
+          "salon_women": 42,
+          "cleaning": 36,
+          "ac_appliance_repair": 18,
+          "multiple": 16,
+          "instahelp_quick_maid": 14,
+          "salon_men_massage": 7,
+          "plumbing": 6,
+          "electrical": 6,
+          "carpentry": 2,
+          "painting": 1
+        },
+        "random_weighted": {
+          "salon_women": 43.489,
+          "cleaning": 37.38599999999999,
+          "multiple": 29.417,
+          "ac_appliance_repair": 13.159,
+          "salon_men_massage": 9.213999999999999,
+          "instahelp_quick_maid": 8.041000000000002,
+          "plumbing": 7.4670000000000005,
+          "electrical": 6.516000000000001,
+          "carpentry": 0.098,
+          "painting": 0.049
+        },
+        "no_bad_experience": {
+          "salon_women": 22,
+          "multiple": 16,
+          "cleaning": 8,
+          "salon_men_massage": 3,
+          "instahelp_quick_maid": 1,
+          "electrical": 1
+        }
+      },
+      "city": {
+        "all": {
+          "other_city": 3,
+          "bengaluru": 1,
+          "hyderabad": 1,
+          "mumbai": 1,
+          "chennai": 1,
+          "delhi_ncr": 1,
+          "kolkata": 1
+        },
+        "weighted": {
+          "other_city": 6.369000000000001,
+          "bengaluru": 3.16,
+          "kolkata": 3.16,
+          "hyderabad": 1.0,
+          "mumbai": 1.0,
+          "chennai": 1.0,
+          "delhi_ncr": 0.049
+        },
+        "random": {
+          "other_city": 3,
+          "bengaluru": 1
+        },
+        "random_weighted": {
+          "other_city": 6.369000000000001,
+          "bengaluru": 3.16
+        },
+        "no_bad_experience": {
+          "chennai": 1
+        }
+      },
+      "household": {
+        "all": {
+          "family_with_kids": 1
+        },
+        "weighted": {
+          "family_with_kids": 3.16
+        },
+        "random": {
+          "family_with_kids": 1
+        },
+        "random_weighted": {
+          "family_with_kids": 3.16
+        },
+        "no_bad_experience": {
+          "family_with_kids": 1
+        }
+      },
+      "acquisition": {
+        "all": {},
+        "weighted": {},
+        "random": {},
+        "random_weighted": {},
+        "no_bad_experience": {}
+      }
+    }
+  },
+  "compare": {
+    "return_reason": {
+      "n_returners": 64,
+      "n_at_risk": 208,
+      "rows": [
+        {
+          "value": "consistent_quality",
+          "returners": 39,
+          "returners_pct": 60.9,
+          "at_risk": 0,
+          "at_risk_pct": 0.0
+        },
+        {
+          "value": "fixed_transparent_price",
+          "returners": 1,
+          "returners_pct": 1.6,
+          "at_risk": 1,
+          "at_risk_pct": 0.5
+        },
+        {
+          "value": "convenient_slots_rescheduling",
+          "returners": 1,
+          "returners_pct": 1.6,
+          "at_risk": 0,
+          "at_risk_pct": 0.0
+        }
+      ]
+    },
+    "non_return_reason": {
+      "n_returners": 64,
+      "n_at_risk": 208,
+      "rows": [
+        {
+          "value": "poor_or_inconsistent_quality",
+          "returners": 2,
+          "returners_pct": 3.1,
+          "at_risk": 113,
+          "at_risk_pct": 54.3
+        },
+        {
+          "value": "support_or_refund_trouble",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 31,
+          "at_risk_pct": 14.9
+        },
+        {
+          "value": "extra_charges_or_upsell",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 25,
+          "at_risk_pct": 12.0
+        },
+        {
+          "value": "no_show_late_or_cancelled",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 24,
+          "at_risk_pct": 11.5
+        },
+        {
+          "value": "costlier_than_local",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 10,
+          "at_risk_pct": 4.8
+        },
+        {
+          "value": "prefers_known_local_person",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 1,
+          "at_risk_pct": 0.5
+        }
+      ]
+    },
+    "turn_to_next": {
+      "n_returners": 64,
+      "n_at_risk": 208,
+      "rows": [
+        {
+          "value": "other_app_or_platform",
+          "returners": 32,
+          "returners_pct": 50.0,
+          "at_risk": 86,
+          "at_risk_pct": 41.3
+        },
+        {
+          "value": "urban_company_again",
+          "returners": 18,
+          "returners_pct": 28.1,
+          "at_risk": 0,
+          "at_risk_pct": 0.0
+        },
+        {
+          "value": "same_pro_directly",
+          "returners": 11,
+          "returners_pct": 17.2,
+          "at_risk": 0,
+          "at_risk_pct": 0.0
+        },
+        {
+          "value": "known_local_provider",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 4,
+          "at_risk_pct": 1.9
+        },
+        {
+          "value": "do_it_themselves",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 1,
+          "at_risk_pct": 0.5
+        }
+      ]
+    },
+    "need_trigger": {
+      "n_returners": 64,
+      "n_at_risk": 208,
+      "rows": [
+        {
+          "value": "routine_due",
+          "returners": 14,
+          "returners_pct": 21.9,
+          "at_risk": 33,
+          "at_risk_pct": 15.9
+        },
+        {
+          "value": "breakdown_urgent",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 35,
+          "at_risk_pct": 16.8
+        },
+        {
+          "value": "self_care_routine",
+          "returners": 8,
+          "returners_pct": 12.5,
+          "at_risk": 11,
+          "at_risk_pct": 5.3
+        },
+        {
+          "value": "event_or_occasion",
+          "returners": 1,
+          "returners_pct": 1.6,
+          "at_risk": 7,
+          "at_risk_pct": 3.4
+        },
+        {
+          "value": "moving_in_or_out",
+          "returners": 1,
+          "returners_pct": 1.6,
+          "at_risk": 2,
+          "at_risk_pct": 1.0
+        }
+      ]
+    },
+    "outside_app": {
+      "n_returners": 64,
+      "n_at_risk": 208,
+      "rows": [
+        {
+          "value": "use_other_app",
+          "returners": 1,
+          "returners_pct": 1.6,
+          "at_risk": 11,
+          "at_risk_pct": 5.3
+        },
+        {
+          "value": "compare_price_with_local",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 3,
+          "at_risk_pct": 1.4
+        },
+        {
+          "value": "use_society_or_whatsapp_group",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 1,
+          "at_risk_pct": 0.5
+        }
+      ]
+    },
+    "unmet_need": {
+      "n_returners": 64,
+      "n_at_risk": 208,
+      "rows": [
+        {
+          "value": "reliable_on_time_arrival",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 39,
+          "at_risk_pct": 18.8
+        },
+        {
+          "value": "warranty_claim_clarity",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 23,
+          "at_risk_pct": 11.1
+        },
+        {
+          "value": "know_fair_price_before_booking",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 17,
+          "at_risk_pct": 8.2
+        },
+        {
+          "value": "know_when_next_service_due",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 4,
+          "at_risk_pct": 1.9
+        },
+        {
+          "value": "know_scope_and_extra_work_cost",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 2,
+          "at_risk_pct": 1.0
+        },
+        {
+          "value": "single_place_for_home_upkeep",
+          "returners": 1,
+          "returners_pct": 1.6,
+          "at_risk": 1,
+          "at_risk_pct": 0.5
+        },
+        {
+          "value": "faster_support_resolution",
+          "returners": 1,
+          "returners_pct": 1.6,
+          "at_risk": 1,
+          "at_risk_pct": 0.5
+        }
+      ]
+    },
+    "expectation_after": {
+      "n_returners": 64,
+      "n_at_risk": 208,
+      "rows": [
+        {
+          "value": "nothing_more",
+          "returners": 11,
+          "returners_pct": 17.2,
+          "at_risk": 24,
+          "at_risk_pct": 11.5
+        },
+        {
+          "value": "warranty_or_fix_if_issue",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 22,
+          "at_risk_pct": 10.6
+        },
+        {
+          "value": "clear_final_price",
+          "returners": 10,
+          "returners_pct": 15.6,
+          "at_risk": 9,
+          "at_risk_pct": 4.3
+        },
+        {
+          "value": "quick_support_response",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 10,
+          "at_risk_pct": 4.8
+        },
+        {
+          "value": "same_professional_next_time",
+          "returners": 7,
+          "returners_pct": 10.9,
+          "at_risk": 0,
+          "at_risk_pct": 0.0
+        }
+      ]
+    },
+    "household": {
+      "n_returners": 64,
+      "n_at_risk": 208,
+      "rows": [
+        {
+          "value": "family_with_kids",
+          "returners": 1,
+          "returners_pct": 1.6,
+          "at_risk": 0,
+          "at_risk_pct": 0.0
+        }
+      ]
+    },
+    "category": {
+      "n_returners": 64,
+      "n_at_risk": 208,
+      "rows": [
+        {
+          "value": "cleaning",
+          "returners": 8,
+          "returners_pct": 12.5,
+          "at_risk": 41,
+          "at_risk_pct": 19.7
+        },
+        {
+          "value": "salon_women",
+          "returners": 15,
+          "returners_pct": 23.4,
+          "at_risk": 30,
+          "at_risk_pct": 14.4
+        },
+        {
+          "value": "multiple",
+          "returners": 13,
+          "returners_pct": 20.3,
+          "at_risk": 21,
+          "at_risk_pct": 10.1
+        },
+        {
+          "value": "ac_appliance_repair",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 24,
+          "at_risk_pct": 11.5
+        },
+        {
+          "value": "instahelp_quick_maid",
+          "returners": 1,
+          "returners_pct": 1.6,
+          "at_risk": 14,
+          "at_risk_pct": 6.7
+        },
+        {
+          "value": "salon_men_massage",
+          "returners": 3,
+          "returners_pct": 4.7,
+          "at_risk": 6,
+          "at_risk_pct": 2.9
+        },
+        {
+          "value": "plumbing",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 7,
+          "at_risk_pct": 3.4
+        },
+        {
+          "value": "electrical",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 3,
+          "at_risk_pct": 1.4
+        },
+        {
+          "value": "water_purifier",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 3,
+          "at_risk_pct": 1.4
+        },
+        {
+          "value": "carpentry",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 3,
+          "at_risk_pct": 1.4
+        },
+        {
+          "value": "painting",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 1,
+          "at_risk_pct": 0.5
+        },
+        {
+          "value": "pest_control",
+          "returners": 0,
+          "returners_pct": 0.0,
+          "at_risk": 1,
+          "at_risk_pct": 0.5
+        }
+      ]
+    }
+  },
+  "segments": {
+    "category": {
+      "repeat_status": {
+        "salon_women": {
+          "will_not_return": 29,
+          "not_stated": 14,
+          "will_return": 13,
+          "repeat_user": 2,
+          "undecided": 1
+        },
+        "cleaning": {
+          "will_not_return": 39,
+          "will_return": 5,
+          "not_stated": 5,
+          "repeat_user": 3,
+          "undecided": 2
+        },
+        "multiple": {
+          "will_not_return": 21,
+          "repeat_user": 8,
+          "not_stated": 8,
+          "will_return": 5
+        },
+        "ac_appliance_repair": {
+          "will_not_return": 21,
+          "not_stated": 6,
+          "undecided": 3
+        },
+        "instahelp_quick_maid": {
+          "will_not_return": 13,
+          "repeat_user": 1,
+          "not_stated": 1,
+          "undecided": 1
+        },
+        "salon_men_massage": {
+          "will_not_return": 5,
+          "not_stated": 4,
+          "will_return": 3,
+          "undecided": 1
+        },
+        "plumbing": {
+          "will_not_return": 7
+        },
+        "electrical": {
+          "not_stated": 4,
+          "will_not_return": 3
+        },
+        "carpentry": {
+          "will_not_return": 2,
+          "undecided": 1
+        },
+        "water_purifier": {
+          "will_not_return": 3
+        },
+        "painting": {
+          "will_not_return": 1,
+          "not_stated": 1
+        },
+        "pest_control": {
+          "undecided": 1,
+          "not_stated": 1
+        }
+      },
+      "unmet_need": {
+        "salon_women": {
+          "none": 49,
+          "reliable_on_time_arrival": 8,
+          "warranty_claim_clarity": 2
+        },
+        "cleaning": {
+          "none": 36,
+          "reliable_on_time_arrival": 12,
+          "know_fair_price_before_booking": 2,
+          "warranty_claim_clarity": 2,
+          "faster_support_resolution": 1,
+          "know_scope_and_extra_work_cost": 1
+        },
+        "multiple": {
+          "none": 28,
+          "know_fair_price_before_booking": 5,
+          "reliable_on_time_arrival": 3,
+          "know_when_next_service_due": 3,
+          "faster_support_resolution": 1,
+          "single_place_for_home_upkeep": 1,
+          "warranty_claim_clarity": 1
+        },
+        "ac_appliance_repair": {
+          "none": 15,
+          "warranty_claim_clarity": 9,
+          "reliable_on_time_arrival": 4,
+          "know_fair_price_before_booking": 2
+        },
+        "instahelp_quick_maid": {
+          "reliable_on_time_arrival": 10,
+          "none": 4,
+          "know_fair_price_before_booking": 1,
+          "single_place_for_home_upkeep": 1
+        },
+        "salon_men_massage": {
+          "none": 10,
+          "reliable_on_time_arrival": 2,
+          "warranty_claim_clarity": 1
+        },
+        "plumbing": {
+          "warranty_claim_clarity": 2,
+          "know_fair_price_before_booking": 2,
+          "reliable_on_time_arrival": 2,
+          "none": 1
+        },
+        "electrical": {
+          "none": 3,
+          "know_fair_price_before_booking": 2,
+          "know_scope_and_extra_work_cost": 1,
+          "warranty_claim_clarity": 1
+        },
+        "carpentry": {
+          "none": 3
+        },
+        "water_purifier": {
+          "warranty_claim_clarity": 2,
+          "none": 1
+        },
+        "painting": {
+          "know_fair_price_before_booking": 1,
+          "none": 1
+        },
+        "pest_control": {
+          "know_when_next_service_due": 1,
+          "know_scope_and_extra_work_cost": 1
+        }
+      },
+      "turn_to_next": {
+        "salon_women": {
+          "not_stated": 29,
+          "other_app_or_platform": 24,
+          "same_pro_directly": 3,
+          "known_local_provider": 2,
+          "urban_company_again": 1
+        },
+        "cleaning": {
+          "not_stated": 27,
+          "other_app_or_platform": 22,
+          "urban_company_again": 3,
+          "same_pro_directly": 2
+        },
+        "multiple": {
+          "other_app_or_platform": 22,
+          "not_stated": 10,
+          "urban_company_again": 10
+        },
+        "ac_appliance_repair": {
+          "not_stated": 27,
+          "known_local_provider": 2,
+          "other_app_or_platform": 1
+        },
+        "instahelp_quick_maid": {
+          "not_stated": 9,
+          "other_app_or_platform": 6,
+          "urban_company_again": 1
+        },
+        "salon_men_massage": {
+          "not_stated": 6,
+          "other_app_or_platform": 6,
+          "same_pro_directly": 1
+        },
+        "plumbing": {
+          "not_stated": 5,
+          "other_app_or_platform": 2
+        },
+        "electrical": {
+          "other_app_or_platform": 2,
+          "urban_company_again": 2,
+          "not_stated": 2,
+          "do_it_themselves": 1
+        },
+        "carpentry": {
+          "not_stated": 2,
+          "other_app_or_platform": 1
+        },
+        "water_purifier": {
+          "not_stated": 2,
+          "other_app_or_platform": 1
+        },
+        "painting": {
+          "not_stated": 2
+        },
+        "pest_control": {
+          "not_stated": 2
+        }
+      }
+    },
+    "city": {
+      "repeat_status": {
+        "other_city": {
+          "not_stated": 2,
+          "will_not_return": 1
+        },
+        "bengaluru": {
+          "will_not_return": 1
+        },
+        "hyderabad": {
+          "not_stated": 1
+        },
+        "mumbai": {
+          "not_stated": 1
+        },
+        "chennai": {
+          "repeat_user": 1
+        },
+        "delhi_ncr": {
+          "not_stated": 1
+        },
+        "kolkata": {
+          "undecided": 1
+        }
+      },
+      "unmet_need": {
+        "other_city": {
+          "none": 2,
+          "know_fair_price_before_booking": 1
+        },
+        "bengaluru": {
+          "reliable_on_time_arrival": 1
+        },
+        "hyderabad": {
+          "none": 1
+        },
+        "mumbai": {
+          "reliable_on_time_arrival": 1
+        },
+        "chennai": {
+          "none": 1
+        },
+        "delhi_ncr": {
+          "none": 1
+        },
+        "kolkata": {
+          "know_when_next_service_due": 1
+        }
+      },
+      "turn_to_next": {
+        "other_city": {
+          "not_stated": 2,
+          "urban_company_again": 1
+        },
+        "bengaluru": {
+          "not_stated": 1
+        },
+        "hyderabad": {
+          "not_stated": 1
+        },
+        "mumbai": {
+          "not_stated": 1
+        },
+        "chennai": {
+          "urban_company_again": 1
+        },
+        "delhi_ncr": {
+          "not_stated": 1
+        },
+        "kolkata": {
+          "not_stated": 1
+        }
+      }
+    },
+    "household": {
+      "repeat_status": {
+        "family_with_kids": {
+          "repeat_user": 1
+        }
+      },
+      "unmet_need": {
+        "family_with_kids": {
+          "none": 1
+        }
+      },
+      "turn_to_next": {
+        "family_with_kids": {
+          "urban_company_again": 1
+        }
+      }
+    },
+    "acquisition": {
+      "repeat_status": {},
+      "unmet_need": {},
+      "turn_to_next": {}
+    }
+  },
+  "silent_leaver_proxy": {
+    "n": 61,
+    "turn_to": {
+      "other_app_or_platform": 47,
+      "same_pro_directly": 11,
+      "urban_company_again": 3
+    },
+    "unmet": {
+      "know_fair_price_before_booking": 2
+    }
+  },
+  "opportunities": [
+    {
+      "need": "warranty_claim_clarity",
+      "posts": 24,
+      "at_risk_pct": 96,
+      "no_bad_exp_pct": 0,
+      "controllability": 0.8,
+      "raw": 37.6,
+      "score": 100
+    },
+    {
+      "need": "know_fair_price_before_booking",
+      "posts": 22,
+      "at_risk_pct": 77,
+      "no_bad_exp_pct": 14,
+      "controllability": 0.7,
+      "raw": 31.022727272727266,
+      "score": 83
+    },
+    {
+      "need": "reliable_on_time_arrival",
+      "posts": 47,
+      "at_risk_pct": 83,
+      "no_bad_exp_pct": 0,
+      "controllability": 0.1,
+      "raw": 8.6,
+      "score": 23
+    },
+    {
+      "need": "know_when_next_service_due",
+      "posts": 4,
+      "at_risk_pct": 100,
+      "no_bad_exp_pct": 0,
+      "controllability": 1.0,
+      "raw": 8.0,
+      "score": 21
+    },
+    {
+      "need": "know_scope_and_extra_work_cost",
+      "posts": 4,
+      "at_risk_pct": 50,
+      "no_bad_exp_pct": 0,
+      "controllability": 0.9,
+      "raw": 5.4,
+      "score": 14
+    },
+    {
+      "need": "single_place_for_home_upkeep",
+      "posts": 2,
+      "at_risk_pct": 50,
+      "no_bad_exp_pct": 50,
+      "controllability": 1.0,
+      "raw": 4.5,
+      "score": 12
+    },
+    {
+      "need": "faster_support_resolution",
+      "posts": 4,
+      "at_risk_pct": 25,
+      "no_bad_exp_pct": 0,
+      "controllability": 0.3,
+      "raw": 1.5,
+      "score": 4
+    }
+  ]
+}
