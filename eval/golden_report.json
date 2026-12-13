@@ -1,0 +1,427 @@
+{
+  "n_items": 20,
+  "overall_agreement": 41.0,
+  "product_fields_agreement": 41.7,
+  "per_field": {
+    "repeat_status": 35.0,
+    "bad_experience": 45.0,
+    "turn_to_next": 35.0,
+    "non_return_reason": 50.0,
+    "unmet_need": 40.0
+  },
+  "misses": [
+    {
+      "id": "0c75c10d09b0f90a",
+      "field": "repeat_status",
+      "human": "repeat_user",
+      "ai": "will_not_return",
+      "text": "they will cancel on the spot... this has happened with me multiple times... over expensive n bad quality korean cheap products they use... all of them are local"
+    },
+    {
+      "id": "0c75c10d09b0f90a",
+      "field": "turn_to_next",
+      "human": "urban_company_again",
+      "ai": "other_app_or_platform",
+      "text": "they will cancel on the spot... this has happened with me multiple times... over expensive n bad quality korean cheap products they use... all of them are local"
+    },
+    {
+      "id": "0c75c10d09b0f90a",
+      "field": "non_return_reason",
+      "human": "not_stated",
+      "ai": "poor_or_inconsistent_quality",
+      "text": "they will cancel on the spot... this has happened with me multiple times... over expensive n bad quality korean cheap products they use... all of them are local"
+    },
+    {
+      "id": "0c75c10d09b0f90a",
+      "field": "unmet_need",
+      "human": "know_fair_price_before_booking",
+      "ai": "none",
+      "text": "they will cancel on the spot... this has happened with me multiple times... over expensive n bad quality korean cheap products they use... all of them are local"
+    },
+    {
+      "id": "35ece38b466dd627",
+      "field": "repeat_status",
+      "human": "repeat_user",
+      "ai": "will_not_return",
+      "text": "Cancellation of my schedule hair cut. Very poor and unprofessional from Mr Asif of UC who was scheduled to do haircut with colouring of myself today at 7 am. When he didn\u2019t reach by 7.15 am , I called him and was told by him that his vehicle had developed some problem and he will reach by 7.45 am bu"
+    },
+    {
+      "id": "35ece38b466dd627",
+      "field": "bad_experience",
+      "human": "no",
+      "ai": "yes",
+      "text": "Cancellation of my schedule hair cut. Very poor and unprofessional from Mr Asif of UC who was scheduled to do haircut with colouring of myself today at 7 am. When he didn\u2019t reach by 7.15 am , I called him and was told by him that his vehicle had developed some problem and he will reach by 7.45 am bu"
+    },
+    {
+      "id": "35ece38b466dd627",
+      "field": "turn_to_next",
+      "human": "known_local_provider",
+      "ai": "not_stated",
+      "text": "Cancellation of my schedule hair cut. Very poor and unprofessional from Mr Asif of UC who was scheduled to do haircut with colouring of myself today at 7 am. When he didn\u2019t reach by 7.15 am , I called him and was told by him that his vehicle had developed some problem and he will reach by 7.45 am bu"
+    },
+    {
+      "id": "35ece38b466dd627",
+      "field": "unmet_need",
+      "human": "know_when_next_service_due",
+      "ai": "reliable_on_time_arrival",
+      "text": "Cancellation of my schedule hair cut. Very poor and unprofessional from Mr Asif of UC who was scheduled to do haircut with colouring of myself today at 7 am. When he didn\u2019t reach by 7.15 am , I called him and was told by him that his vehicle had developed some problem and he will reach by 7.45 am bu"
+    },
+    {
+      "id": "ed3a8a23486d4f09",
+      "field": "repeat_status",
+      "human": "will_return",
+      "ai": "not_stated",
+      "text": "best help for everything. just add options of type of work we need to get done by maids. also, a regular maid option monthly basis"
+    },
+    {
+      "id": "438bbe48c80c0856",
+      "field": "repeat_status",
+      "human": "undecided",
+      "ai": "will_not_return",
+      "text": "Free Pedicure at 1pm, is such a scam. At 1:00, added it to my package preloaded cart, started the payment. By the time I completed UPI payment at 1:01pm, the offer was removed from my basket. The app just confirmed the regular package and no way to raise customer complaint. Yes madam, please stop fo"
+    },
+    {
+      "id": "438bbe48c80c0856",
+      "field": "bad_experience",
+      "human": "no",
+      "ai": "yes",
+      "text": "Free Pedicure at 1pm, is such a scam. At 1:00, added it to my package preloaded cart, started the payment. By the time I completed UPI payment at 1:01pm, the offer was removed from my basket. The app just confirmed the regular package and no way to raise customer complaint. Yes madam, please stop fo"
+    },
+    {
+      "id": "438bbe48c80c0856",
+      "field": "unmet_need",
+      "human": "know_fair_price_before_booking",
+      "ai": "warranty_claim_clarity",
+      "text": "Free Pedicure at 1pm, is such a scam. At 1:00, added it to my package preloaded cart, started the payment. By the time I completed UPI payment at 1:01pm, the offer was removed from my basket. The app just confirmed the regular package and no way to raise customer complaint. Yes madam, please stop fo"
+    },
+    {
+      "id": "44d4cb054de4992e",
+      "field": "unmet_need",
+      "human": "know_scope_and_extra_work_cost",
+      "ai": "none",
+      "text": "Washing Machine Repair Service and Poor Quality Parts. I\u2019ve been using my Whirlpool washing machine for more than 8 years, and this was the very first repair it ever needed. In January, I booked a service through Urban Company, where the technician told me the gearbox, pulley, and V-belt were damage"
+    },
+    {
+      "id": "83d6659479e2a058",
+      "field": "repeat_status",
+      "human": "repeat_user",
+      "ai": "will_not_return",
+      "text": "the tip always is set to 75 .you remove for future or not it doesn't matter. I would want top.tip how much I want why is it even if u remove tops for future then also hardest 75 is added. I would want to give it to the professional directly .This is seriously a loot."
+    },
+    {
+      "id": "83d6659479e2a058",
+      "field": "bad_experience",
+      "human": "no",
+      "ai": "yes",
+      "text": "the tip always is set to 75 .you remove for future or not it doesn't matter. I would want top.tip how much I want why is it even if u remove tops for future then also hardest 75 is added. I would want to give it to the professional directly .This is seriously a loot."
+    },
+    {
+      "id": "83d6659479e2a058",
+      "field": "non_return_reason",
+      "human": "not_stated",
+      "ai": "extra_charges_or_upsell",
+      "text": "the tip always is set to 75 .you remove for future or not it doesn't matter. I would want top.tip how much I want why is it even if u remove tops for future then also hardest 75 is added. I would want to give it to the professional directly .This is seriously a loot."
+    },
+    {
+      "id": "83d6659479e2a058",
+      "field": "unmet_need",
+      "human": "know_fair_price_before_booking",
+      "ai": "none",
+      "text": "the tip always is set to 75 .you remove for future or not it doesn't matter. I would want top.tip how much I want why is it even if u remove tops for future then also hardest 75 is added. I would want to give it to the professional directly .This is seriously a loot."
+    },
+    {
+      "id": "f64c325c83dee0f2",
+      "field": "repeat_status",
+      "human": "repeat_user",
+      "ai": "will_return",
+      "text": "Niha Ansari is really professional in her service she has given me excellent hydra experience will definitely rebook her again thanks for the lovely experience \u2764\ufe0f"
+    },
+    {
+      "id": "f64c325c83dee0f2",
+      "field": "bad_experience",
+      "human": "yes",
+      "ai": "no",
+      "text": "Niha Ansari is really professional in her service she has given me excellent hydra experience will definitely rebook her again thanks for the lovely experience \u2764\ufe0f"
+    },
+    {
+      "id": "f64c325c83dee0f2",
+      "field": "turn_to_next",
+      "human": "urban_company_again",
+      "ai": "other_app_or_platform",
+      "text": "Niha Ansari is really professional in her service she has given me excellent hydra experience will definitely rebook her again thanks for the lovely experience \u2764\ufe0f"
+    },
+    {
+      "id": "f64c325c83dee0f2",
+      "field": "unmet_need",
+      "human": "reach_same_trusted_pro",
+      "ai": "none",
+      "text": "Niha Ansari is really professional in her service she has given me excellent hydra experience will definitely rebook her again thanks for the lovely experience \u2764\ufe0f"
+    },
+    {
+      "id": "9199985545f43e3f",
+      "field": "turn_to_next",
+      "human": "not_stated",
+      "ai": "other_app_or_platform",
+      "text": "Pathetic. Their instant services are pathetic, they don\u2019t fulfill the commitment and then they don\u2019t even take the responsibility to fix the issue"
+    },
+    {
+      "id": "9199985545f43e3f",
+      "field": "non_return_reason",
+      "human": "not_stated",
+      "ai": "poor_or_inconsistent_quality",
+      "text": "Pathetic. Their instant services are pathetic, they don\u2019t fulfill the commitment and then they don\u2019t even take the responsibility to fix the issue"
+    },
+    {
+      "id": "b680922662738da4",
+      "field": "non_return_reason",
+      "human": "not_stated",
+      "ai": "no_show_late_or_cancelled",
+      "text": "One of the worst communication gap when opted for cleaning service. I habe asked cleaning people to come by the said time already inspite of reminder and confirmation he had cancelled the booking saying my phone was. It reachable before they started and charged 499 . They did not even visit my home "
+    },
+    {
+      "id": "b680922662738da4",
+      "field": "unmet_need",
+      "human": "know_when_next_service_due",
+      "ai": "reliable_on_time_arrival",
+      "text": "One of the worst communication gap when opted for cleaning service. I habe asked cleaning people to come by the said time already inspite of reminder and confirmation he had cancelled the booking saying my phone was. It reachable before they started and charged 499 . They did not even visit my home "
+    },
+    {
+      "id": "e25c0cc04ccc3881",
+      "field": "repeat_status",
+      "human": "undecided",
+      "ai": "will_not_return",
+      "text": "They are literally doing a scam and people are not aware. They are selling a 3 day pass and then again asking for money when booking on any slot and saying it's due to the rush time. As if their steady increase of price after each order is already not problematic."
+    },
+    {
+      "id": "e25c0cc04ccc3881",
+      "field": "turn_to_next",
+      "human": "neighbour_family_friend",
+      "ai": "other_app_or_platform",
+      "text": "They are literally doing a scam and people are not aware. They are selling a 3 day pass and then again asking for money when booking on any slot and saying it's due to the rush time. As if their steady increase of price after each order is already not problematic."
+    },
+    {
+      "id": "e25c0cc04ccc3881",
+      "field": "non_return_reason",
+      "human": "costlier_than_local",
+      "ai": "extra_charges_or_upsell",
+      "text": "They are literally doing a scam and people are not aware. They are selling a 3 day pass and then again asking for money when booking on any slot and saying it's due to the rush time. As if their steady increase of price after each order is already not problematic."
+    },
+    {
+      "id": "e25c0cc04ccc3881",
+      "field": "unmet_need",
+      "human": "warranty_claim_clarity",
+      "ai": "none",
+      "text": "They are literally doing a scam and people are not aware. They are selling a 3 day pass and then again asking for money when booking on any slot and saying it's due to the rush time. As if their steady increase of price after each order is already not problematic."
+    },
+    {
+      "id": "e2658772f8a356ac",
+      "field": "turn_to_next",
+      "human": "known_local_provider",
+      "ai": "not_stated",
+      "text": "Urban company scam in the name of Mia directing in the service. I opted for an AC servicing in the month of February 2023 and the technician is auto assigned by the urban clap and the technician came in he informed me that no leakage found in any of the Ac unit however to he wants to check the coil "
+    },
+    {
+      "id": "e2658772f8a356ac",
+      "field": "non_return_reason",
+      "human": "support_or_refund_trouble",
+      "ai": "poor_or_inconsistent_quality",
+      "text": "Urban company scam in the name of Mia directing in the service. I opted for an AC servicing in the month of February 2023 and the technician is auto assigned by the urban clap and the technician came in he informed me that no leakage found in any of the Ac unit however to he wants to check the coil "
+    },
+    {
+      "id": "10b36d424161e2de",
+      "field": "turn_to_next",
+      "human": "society_or_whatsapp_group",
+      "ai": "not_stated",
+      "text": "Even 1 star is also more then enough very worest service. They are only Running business for money. not recommended."
+    },
+    {
+      "id": "10b36d424161e2de",
+      "field": "non_return_reason",
+      "human": "poor_or_inconsistent_quality",
+      "ai": "costlier_than_local",
+      "text": "Even 1 star is also more then enough very worest service. They are only Running business for money. not recommended."
+    },
+    {
+      "id": "10b36d424161e2de",
+      "field": "unmet_need",
+      "human": "warranty_claim_clarity",
+      "ai": "none",
+      "text": "Even 1 star is also more then enough very worest service. They are only Running business for money. not recommended."
+    },
+    {
+      "id": "744fb5da276a5400",
+      "field": "repeat_status",
+      "human": "repeat_user",
+      "ai": "will_return",
+      "text": "Made the switch from another home salon service and it was absolutely worth it. They did a fantastic job, and my mother is incredibly happy with her service. Will definitely book again!"
+    },
+    {
+      "id": "744fb5da276a5400",
+      "field": "bad_experience",
+      "human": "yes",
+      "ai": "no",
+      "text": "Made the switch from another home salon service and it was absolutely worth it. They did a fantastic job, and my mother is incredibly happy with her service. Will definitely book again!"
+    },
+    {
+      "id": "744fb5da276a5400",
+      "field": "turn_to_next",
+      "human": "urban_company_again",
+      "ai": "other_app_or_platform",
+      "text": "Made the switch from another home salon service and it was absolutely worth it. They did a fantastic job, and my mother is incredibly happy with her service. Will definitely book again!"
+    },
+    {
+      "id": "744fb5da276a5400",
+      "field": "unmet_need",
+      "human": "know_fair_price_before_booking",
+      "ai": "none",
+      "text": "Made the switch from another home salon service and it was absolutely worth it. They did a fantastic job, and my mother is incredibly happy with her service. Will definitely book again!"
+    },
+    {
+      "id": "e84a8ffdfde83ee8",
+      "field": "repeat_status",
+      "human": "repeat_user",
+      "ai": "will_return",
+      "text": "Superb service very happy. The service provided by the professional was extraordinary. he reached before time And patiently heard all my queries and answered. I was so happy with my query addressal that instead of one work I made him do three work but My concern is that when he was working here, he "
+    },
+    {
+      "id": "e84a8ffdfde83ee8",
+      "field": "bad_experience",
+      "human": "yes",
+      "ai": "no",
+      "text": "Superb service very happy. The service provided by the professional was extraordinary. he reached before time And patiently heard all my queries and answered. I was so happy with my query addressal that instead of one work I made him do three work but My concern is that when he was working here, he "
+    },
+    {
+      "id": "402f08f46f063804",
+      "field": "repeat_status",
+      "human": "repeat_user",
+      "ai": "will_not_return",
+      "text": "professionals are not coming on time. Help chatbot is of no much use. Calls from UC are being filtered by airtel. this has to be sorted out"
+    },
+    {
+      "id": "402f08f46f063804",
+      "field": "bad_experience",
+      "human": "not_stated",
+      "ai": "yes",
+      "text": "professionals are not coming on time. Help chatbot is of no much use. Calls from UC are being filtered by airtel. this has to be sorted out"
+    },
+    {
+      "id": "402f08f46f063804",
+      "field": "turn_to_next",
+      "human": "urban_company_again",
+      "ai": "other_app_or_platform",
+      "text": "professionals are not coming on time. Help chatbot is of no much use. Calls from UC are being filtered by airtel. this has to be sorted out"
+    },
+    {
+      "id": "402f08f46f063804",
+      "field": "unmet_need",
+      "human": "none",
+      "ai": "reliable_on_time_arrival",
+      "text": "professionals are not coming on time. Help chatbot is of no much use. Calls from UC are being filtered by airtel. this has to be sorted out"
+    },
+    {
+      "id": "5fb19bca2300cffb",
+      "field": "repeat_status",
+      "human": "repeat_user",
+      "ai": "will_not_return",
+      "text": "Most unreliable service They will cancel at the very last minute not occasionally but time after time. No advance warning just minutes before the service is due. I wouldn't recommend it to anyone"
+    },
+    {
+      "id": "5fb19bca2300cffb",
+      "field": "turn_to_next",
+      "human": "not_stated",
+      "ai": "other_app_or_platform",
+      "text": "Most unreliable service They will cancel at the very last minute not occasionally but time after time. No advance warning just minutes before the service is due. I wouldn't recommend it to anyone"
+    },
+    {
+      "id": "5fb19bca2300cffb",
+      "field": "non_return_reason",
+      "human": "not_stated",
+      "ai": "poor_or_inconsistent_quality",
+      "text": "Most unreliable service They will cancel at the very last minute not occasionally but time after time. No advance warning just minutes before the service is due. I wouldn't recommend it to anyone"
+    },
+    {
+      "id": "e2027822a1066187",
+      "field": "repeat_status",
+      "human": "repeat_user",
+      "ai": "not_stated",
+      "text": "Needed many things to change. Ur app need many things to change like if a person is rejected. At that person is not to be show. Again if lack of person is there than Change the time slot. And one thing more u have to do a person not have give job till a given schedule by company for example for trim"
+    },
+    {
+      "id": "e2027822a1066187",
+      "field": "bad_experience",
+      "human": "yes",
+      "ai": "no",
+      "text": "Needed many things to change. Ur app need many things to change like if a person is rejected. At that person is not to be show. Again if lack of person is there than Change the time slot. And one thing more u have to do a person not have give job till a given schedule by company for example for trim"
+    },
+    {
+      "id": "e2027822a1066187",
+      "field": "turn_to_next",
+      "human": "urban_company_again",
+      "ai": "not_stated",
+      "text": "Needed many things to change. Ur app need many things to change like if a person is rejected. At that person is not to be show. Again if lack of person is there than Change the time slot. And one thing more u have to do a person not have give job till a given schedule by company for example for trim"
+    },
+    {
+      "id": "e2027822a1066187",
+      "field": "unmet_need",
+      "human": "know_fair_price_before_booking",
+      "ai": "none",
+      "text": "Needed many things to change. Ur app need many things to change like if a person is rejected. At that person is not to be show. Again if lack of person is there than Change the time slot. And one thing more u have to do a person not have give job till a given schedule by company for example for trim"
+    },
+    {
+      "id": "e5cdb7abe1da4ce5",
+      "field": "bad_experience",
+      "human": "not_stated",
+      "ai": "yes",
+      "text": "THE APP IS BROKEN! last year I have purchased the M1 water purifier it is still under warranty now I want some support but the In-app chatbot is broken it is not replying to any of my messages....I don't know what should I do now... urban company is not replying on the mail...I am still very pissed "
+    },
+    {
+      "id": "e5cdb7abe1da4ce5",
+      "field": "turn_to_next",
+      "human": "other_app_or_platform",
+      "ai": "not_stated",
+      "text": "THE APP IS BROKEN! last year I have purchased the M1 water purifier it is still under warranty now I want some support but the In-app chatbot is broken it is not replying to any of my messages....I don't know what should I do now... urban company is not replying on the mail...I am still very pissed "
+    },
+    {
+      "id": "e5cdb7abe1da4ce5",
+      "field": "non_return_reason",
+      "human": "not_stated",
+      "ai": "support_or_refund_trouble",
+      "text": "THE APP IS BROKEN! last year I have purchased the M1 water purifier it is still under warranty now I want some support but the In-app chatbot is broken it is not replying to any of my messages....I don't know what should I do now... urban company is not replying on the mail...I am still very pissed "
+    },
+    {
+      "id": "593b7dbd2e306270",
+      "field": "repeat_status",
+      "human": "repeat_user",
+      "ai": "will_return",
+      "text": "Very good app, kal hi download kiya aur already 5 star de raha hu. loading time bhi kam hai aur design mast hai. Definitely recommending to friends"
+    },
+    {
+      "id": "593b7dbd2e306270",
+      "field": "bad_experience",
+      "human": "yes",
+      "ai": "no",
+      "text": "Very good app, kal hi download kiya aur already 5 star de raha hu. loading time bhi kam hai aur design mast hai. Definitely recommending to friends"
+    },
+    {
+      "id": "593b7dbd2e306270",
+      "field": "turn_to_next",
+      "human": "urban_company_again",
+      "ai": "other_app_or_platform",
+      "text": "Very good app, kal hi download kiya aur already 5 star de raha hu. loading time bhi kam hai aur design mast hai. Definitely recommending to friends"
+    },
+    {
+      "id": "a25ef611264944e7",
+      "field": "bad_experience",
+      "human": "no",
+      "ai": "yes",
+      "text": "Worst service and bot. The bot does not understand and always cancels services. Not easy to get connected to an agent. Agents do not help and always provide false promises and say they will call but never call when they do not have a solution and say they have a technical issue. Worst service and wo"
+    },
+    {
+      "id": "a25ef611264944e7",
+      "field": "non_return_reason",
+      "human": "not_stated",
+      "ai": "poor_or_inconsistent_quality",
+      "text": "Worst service and bot. The bot does not understand and always cancels services. Not easy to get connected to an agent. Agents do not help and always provide false promises and say they will call but never call when they do not have a solution and say they have a technical issue. Worst service and wo"
+    }
+  ]
+}
